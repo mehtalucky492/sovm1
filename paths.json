@@ -1,0 +1,10 @@
+{
+  "mappings": [
+    "/content/sovm1/:/",
+    "/content/sovm1/configuration:/.helix/config.json",
+    "/content/sovm1/metadata:/metadata.json"
+  ],
+  "includes": [
+    "/content/sovm1/"
+  ]
+}
